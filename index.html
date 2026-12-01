@@ -131,6 +131,10 @@
     .social a{text-decoration:underline;text-underline-offset:3px}
     footer{padding:8px 0 40px;color:var(--muted);font-size:14px}
     footer a{text-decoration:underline;text-underline-offset:3px}
+    .klasane-teaser{display:grid;grid-template-columns:120px minmax(0,1fr);gap:28px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px 26px;box-shadow:0 4px 18px rgba(23,24,45,.04)}
+    .klasane-teaser img{width:120px;aspect-ratio:9/16;object-fit:cover;border-radius:16px;box-shadow:0 8px 22px rgba(23,24,45,.12)}
+    .klasane-teaser h2{margin:0 0 8px}
+    .klasane-teaser p{color:var(--muted);max-width:36rem;margin:0 0 16px}
     @media (max-width:860px){
       .nav-in{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:12px;row-gap:2px}
       .nav-in > .brand{grid-column:1;grid-row:1}
@@ -149,9 +153,11 @@
     }
     @media (max-width:700px){
       body{font-size:16px}
-      .hero .btn,.path .dest,.about-top .btn,.cta .btn{width:100%}
+      .hero .btn,.path .dest,.about-top .btn,.cta .btn,.klasane-teaser .btn{width:100%}
       .nav .btn{width:auto}
       .card{padding:20px}
+      .klasane-teaser{grid-template-columns:1fr;padding:20px}
+      .klasane-teaser img{width:148px}
     }
     @media (prefers-reduced-motion:reduce){
       html{scroll-behavior:auto}
@@ -203,6 +209,7 @@
             <li><a href="#skoly">Školy</a></li>
             <li><a href="#firmy">Firmy</a></li>
             <li><a href="#o-mne">O mně</a></li>
+            <li><a href="/klasane/">Klasané</a></li>
             <li><a href="#ohlasy">Reference</a></li>
             <li><a href="/sborovna-sablony/">Pro ředitele</a></li>
             <li><a href="#kontakt">Kontakt</a></li>
@@ -312,6 +319,21 @@
       </div>
     </section>
 
+
+    <section id="klasane" aria-labelledby="klasane-teaser-title">
+      <div class="wrap">
+        <article class="klasane-teaser">
+          <img src="/video/klasane-tridni-schuzky.jpg" width="720" height="1280" alt="Tři Klasané v učebně u tabule s nápisem Třídní schůzky">
+          <div>
+            <p class="eyebrow">Hraju si s AI</p>
+            <h2 id="klasane-teaser-title">Klasané</h2>
+            <p>Tři mimozemšťané z naší multikulturní školy, se kterými si potají hraju už nějakou dobu. Poprvé je pouštím ven.</p>
+            <a class="btn btn-ghost" href="/klasane/">Podívat se na první sketch <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <section id="ohlasy" aria-labelledby="ohlasy-title">
       <div class="wrap">
         <p class="eyebrow">Reference</p>
@@ -379,7 +401,7 @@
   </main>
   <footer>
     <div class="wrap">
-      <p>© <span id="year">2026</span> Tomáš Kováč · i-school.cz · <a href="/sitemap.xml">Mapa webu</a></p>
+      <p>© <span id="year">2026</span> Tomáš Kováč · i-school.cz · <a href="/klasane/">Klasané</a> · <a href="/sitemap.xml">Mapa webu</a></p>
     </div>
   </footer>
   <script>
