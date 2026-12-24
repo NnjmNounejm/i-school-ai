@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Tomáš Kováč">
+  <meta name="description" content="Improvizace a praktická AI pro firemní týmy. Aplikovaná improvizace a workshopy AI na reálných pracovních úkolech. Vždy osobně, na míru vašemu týmu.">
+  <meta name="keywords" content="improvizace pro firmy, aplikovaná improvizace, workshop AI pro firmy, školení AI pro týmy, komunikace v týmu, spolupráce">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#fefaf1">
+  <link rel="canonical" href="https://i-school.cz/firmy/">
+  <link rel="alternate" type="text/markdown" href="https://i-school.cz/llms.txt">
+  <meta property="og:title" content="Improvizace a praktická AI pro firemní týmy · Tomáš Kováč">
+  <meta property="og:description" content="Pomáhám týmům lépe spolu mluvit, spolupracovat a rychle reagovat na změny. A učím je používat AI tak, aby jim v běžné práci šetřila čas.">
+  <meta property="og:url" content="https://i-school.cz/firmy/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="cs_CZ">
+  <meta property="og:site_name" content="i-school.cz">
+  <meta property="og:image" content="https://i-school.cz/og.jpg">
+  <meta property="og:image:secure_url" content="https://i-school.cz/og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Tomáš Kováč">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Improvizace a praktická AI pro firemní týmy · Tomáš Kováč">
+  <meta name="twitter:description" content="Aplikovaná improvizace a praktická AI pro firemní týmy. Vždy osobně, na míru.">
+  <meta name="twitter:image" content="https://i-school.cz/og.jpg">
+  <meta name="twitter:image:alt" content="Tomáš Kováč">
+  <title>Improvizace a praktická AI pro firemní týmy · Tomáš Kováč</title>
+  <link rel="icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <style>
+    @font-face{font-family:"Fraunces";src:url("/fonts/fraunces.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+    @font-face{font-family:"Fraunces";src:url("/fonts/fraunces-italic.woff2") format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+    @font-face{font-family:"Plus Jakarta Sans";src:url("/fonts/plus-jakarta-sans.woff2") format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
+    :root{
+      --cream:#fefaf1;--navy:#17182d;--coral:#f26644;--coral-d:#d9502f;--coral-ink:#c5320e;
+      --muted:#525466;--line:#e6dfcf;--butter:#f8e8ab;--lav:#ccc5ff;--card:#fffdf8;
+      --serif:"Fraunces",Georgia,"Times New Roman",serif;
+      --sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+      --max:1080px
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:var(--sans);color:var(--navy);background:var(--cream);line-height:1.55;font-size:17px;-webkit-font-smoothing:antialiased}
+    body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:
+      radial-gradient(42rem 34rem at -8% -6%,rgba(248,232,171,.85),transparent 70%),
+      radial-gradient(40rem 36rem at 108% 104%,rgba(204,197,255,.55),transparent 70%),
+      radial-gradient(26rem 22rem at 92% -4%,rgba(242,102,68,.10),transparent 70%)}
+    img{max-width:100%;height:auto}
+    a{color:inherit}
+    :focus{outline:none}
+    :focus-visible{outline:3px solid var(--coral-ink);outline-offset:3px}
+    .skip{position:absolute;left:12px;top:-48px;z-index:40;background:var(--navy);color:#fff;padding:10px 14px;border-radius:10px;text-decoration:none}
+    .skip:focus{top:12px}
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    .wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+    h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.015em;line-height:1.14;text-wrap:balance}
+    h1{font-size:clamp(30px,4vw,46px);margin:0}
+    h1 em{font-style:italic;font-weight:500;color:var(--coral-ink)}
+    h2{font-size:clamp(28px,4vw,40px);margin:0 0 14px}
+    h3{font-size:clamp(22px,2.4vw,28px);margin:0 0 10px}
+    p{margin:0 0 12px}
+    section{padding:64px 0}
+    section,[id]{scroll-margin-top:96px}
+    .eyebrow{display:inline-block;font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--coral-ink);background:rgba(242,102,68,.10);padding:6px 12px;border-radius:999px;margin:0 0 16px}
+    .lead{color:var(--muted);font-size:18px;max-width:40rem}
+    .nav{position:sticky;top:0;z-index:20;padding:12px 0 0}
+    .nav-in{display:flex;align-items:center;justify-content:space-between;gap:10px 18px;flex-wrap:wrap;background:rgba(255,253,248,.92);backdrop-filter:blur(10px);border:1px solid rgba(23,24,45,.06);box-shadow:0 6px 24px rgba(23,24,45,.06);border-radius:28px;padding:8px 10px 8px 14px}
+    .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--serif);font-weight:600;font-size:18px;min-height:44px}
+    .logo{width:34px;height:34px;border-radius:50%;background:var(--coral-ink);color:#fff;display:grid;place-items:center;font-family:var(--serif);font-size:18px;font-weight:600}
+    nav ul{display:flex;flex-wrap:wrap;gap:2px 4px;list-style:none;padding:0;margin:0}
+    nav a{display:inline-flex;align-items:center;min-height:44px;padding:6px 10px;text-decoration:none;font-weight:600;font-size:15px;border-radius:999px}
+    nav a:hover,nav a[aria-current="page"]{background:rgba(23,24,45,.04)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:650;border-radius:999px;padding:14px 22px;font-size:16px;line-height:1.2;border:1px solid transparent;transition:background .15s,transform .15s}
+    .btn:hover{transform:translateY(-1px)}
+    .btn-coral{background:var(--coral-ink);color:#fff}
+    .btn-coral:hover{background:#ae2c0c}
+    .btn-ghost{background:#fff;color:var(--navy);border-color:var(--line)}
+    .btn-ghost:hover{border-color:#cfc6b2}
+    .btn-sm{padding:10px 16px;font-size:14.5px;min-height:44px}
+    .hero{padding:36px 0 28px}
+    .hero .lead{margin:18px 0 0;color:var(--navy)}
+    .avail{margin:16px 0 0;font-weight:650;color:var(--navy)}
+    .nowrap{white-space:nowrap}
+    .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:0 4px 18px rgba(23,24,45,.04)}
+    .offers{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:8px}
+    .offer-impro{background:linear-gradient(180deg,#fff6d6 0%,var(--card) 42%)}
+    .offer-ai{background:linear-gradient(180deg,#f4f1ff 0%,var(--card) 42%)}
+    .offer p{color:var(--navy)}
+    .offer ul{margin:8px 0 16px;padding:0 0 0 1.15rem;color:var(--navy)}
+    .offer li{margin:0 0 8px}
+    .offer .format{color:var(--muted);margin:0}
+    .quotes{display:grid;grid-template-columns:1fr;gap:16px;margin-top:22px}
+    .quote{margin:0;min-width:0;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+    .quote blockquote{margin:0;quotes:none;font-family:var(--serif);font-weight:500;font-style:italic;font-size:clamp(18px,2vw,22px);line-height:1.35;letter-spacing:-.015em}
+    .quote blockquote::before,.quote blockquote::after{content:none}
+    .quote figcaption{font-size:14.5px;font-weight:600;font-style:normal;color:var(--muted)}
+    .clients{color:var(--muted);margin:18px 0 0}
+    .contact-band{padding-top:12px}
+    .cta{background:var(--navy);color:#fff;border-radius:28px;padding:44px;position:relative;overflow:hidden}
+    .cta:before{content:"";position:absolute;width:420px;height:420px;right:-120px;top:-160px;background:radial-gradient(circle,rgba(242,102,68,.45),transparent 65%)}
+    .cta:after{content:"";position:absolute;width:380px;height:380px;left:-140px;bottom:-200px;background:radial-gradient(circle,rgba(204,197,255,.28),transparent 65%)}
+    .cta>*{position:relative;z-index:1}
+    .cta h2{color:#fff}
+    .cta p{color:rgba(255,255,255,.88);max-width:40rem}
+    .cta .eyebrow{color:#fff;background:rgba(242,102,68,.35)}
+    .cta .avail{color:#fff}
+    .cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+    .cta .btn-ghost:hover{border-color:#fff}
+    footer{padding:8px 0 40px;color:var(--muted);font-size:14px}
+    footer a{text-decoration:underline;text-underline-offset:3px}
+    @media (max-width:860px){
+      .nav-in{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:12px;row-gap:2px}
+      .nav-in > .brand{grid-column:1;grid-row:1}
+      .nav-in > .btn{grid-column:2;grid-row:1;justify-self:end}
+      .nav-in > nav{grid-column:1 / -1;grid-row:2}
+      .offers{grid-template-columns:1fr}
+      .hero{padding:20px 0 4px}
+      .ctas{margin-top:16px}
+      section{padding:48px 0}
+      .cta{padding:30px 22px;border-radius:22px}
+    }
+    @media (max-width:700px){
+      body{font-size:16px}
+      .hero .btn,.cta .btn{width:100%}
+      .nav .btn{width:auto}
+      .card{padding:20px}
+    }
+    @media (prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      .btn{transition:none}
+      .btn:hover{transform:none}
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Service",
+    "name":"Improvizace a praktická AI pro firemní týmy",
+    "url":"https://i-school.cz/firmy/",
+    "provider":{
+      "@type":"Person",
+      "name":"Tomáš Kováč",
+      "url":"https://i-school.cz/",
+      "email":"tomas\u0040panucitel.cz",
+      "telephone":"+420724287466"
+    },
+    "areaServed":"CZ",
+    "serviceType":["Aplikovaná improvizace pro firmy","Praktické AI pro firmy a týmy"],
+    "description":"Workshopy aplikované improvizace a praktické AI pro firemní týmy. Vždy osobně, na míru."
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#obsah">Přeskočit na obsah</a>
+  <header class="nav">
+    <div class="wrap">
+      <div class="nav-in">
+        <a class="brand" href="/"><span class="logo" aria-hidden="true">i</span> i-school.cz</a>
+        <nav aria-label="Hlavní navigace">
+          <ul>
+            <li><a href="/#skoly">Školy</a></li>
+            <li><a href="/firmy/" aria-current="page">Firmy</a></li>
+            <li><a href="/#o-mne">O mně</a></li>
+            <li><a href="/klasane/">Klasané</a></li>
+            <li><a href="/#ohlasy">Reference</a></li>
+            <li><a href="/sborovna-sablony/">Pro ředitele</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+          </ul>
+        </nav>
+        <a class="btn btn-coral btn-sm" href="tel:+420724287466">724&nbsp;287&nbsp;466</a>
+      </div>
+    </div>
+  </header>
+  <main id="obsah">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <p class="eyebrow">Pro firmy a týmy</p>
+        <h1 id="hero-title">Improvizace a praktická AI pro <em>firemní týmy</em></h1>
+        <p class="lead">Pomáhám týmům lépe spolu mluvit, spolupracovat a rychle reagovat na změny. A učím je používat AI tak, aby jim v běžné práci šetřila čas.</p>
+        <div class="ctas">
+          <a class="btn btn-coral" href="#kontakt">Domluvit úvodní schůzku</a>
+          <a class="btn btn-ghost" href="tel:+420724287466">Zavolat 724&nbsp;287&nbsp;466</a>
+        </div>
+        <p class="avail">Volné pondělky pro workshopy: <span class="nowrap">březen–květen 2027</span></p>
+      </div>
+    </section>
+
+    <section id="nabidka" aria-labelledby="nabidka-title">
+      <div class="wrap">
+        <p class="eyebrow">Nabídka</p>
+        <h2 id="nabidka-title">Dvě témata pro firemní týmy</h2>
+        <p class="lead">Workshopy vedu vždy osobně u vás ve firmě. Obsah přizpůsobím tomu, co váš tým skutečně potřebuje.</p>
+        <div class="offers">
+          <article class="card offer offer-impro" id="improvizace">
+            <h3>Aplikovaná improvizace pro firemní týmy</h3>
+            <p>Improvizace u mě není o tom být vtipný ani o hraní scének. Je to praktický trénink komunikace, spolupráce a pohotové reakce na změny. Místo „ano, ale“ se učíme říkat „ano, a“ – přijmout nápad kolegy a rozvinout ho. Pracujeme v prostředí bez strachu z chyby, takže se lidé odváží zkoušet nové věci a mluvit otevřeně.</p>
+            <p><strong>Co si tým odnese:</strong></p>
+            <ul>
+              <li>lepší naslouchání a jasnější komunikaci mezi kolegy,</li>
+              <li>spolupráci napříč týmem, i mezi lidmi, kteří se běžně nepotkávají,</li>
+              <li>pohotovější reakce, když se plány změní,</li>
+              <li>uvolněnější atmosféru, ve které se lidé nebojí ozvat.</li>
+            </ul>
+            <p class="format">Formát: půldenní nebo celodenní workshop osobně u vás ve firmě, obsah přizpůsobím vašemu týmu.</p>
+          </article>
+          <article class="card offer offer-ai" id="ai">
+            <h3>Praktické AI pro firmy a týmy</h3>
+            <p>Žádná teorie o budoucnosti AI. Pracujeme s úkoly, které váš tým řeší každý den: psaní a úpravy textů, shrnutí podkladů, příprava nabídek, práce s dokumenty a tabulkami. Účastníci si vyzkoušejí, jak AI zadat roli, cíl a kontext, jak její výstupy ověřit a jak si postavit vlastní postup nebo jednoduchého pomocníka pro opakovanou práci.</p>
+            <p><strong>Co si tým odnese:</strong></p>
+            <ul>
+              <li>konkrétní postupy, které může použít hned druhý den,</li>
+              <li>vlastní zadání a šablony pro opakované úkoly,</li>
+              <li>jasno v tom, co AI umí, kde chybuje a co jí nesvěřovat.</li>
+            </ul>
+            <p class="format">Formát: workshop, mentoring nebo série setkání podle potřeb týmu, vždy osobně.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="ohlasy" aria-labelledby="ohlasy-title">
+      <div class="wrap">
+        <p class="eyebrow">Reference</p>
+        <h2 id="ohlasy-title">Co říkají účastníci po workshopu</h2>
+        <p>Workshopy aplikované improvizace vedu například pro firmu Siemens.</p>
+        <div class="quotes">
+          <figure class="card quote">
+            <blockquote>„Pokud mám být upřímná, nic moc jsem od toho nečekala. Nakonec to bylo úžasné. Všichni jsme vystoupili z komfortní zóny, improvizovali a výsledek byl skvělý. Navíc jsem zjistila, jak skvělé kolegy v divizi máme, i když se neznáme.“</blockquote>
+            <figcaption>Účastnice workshopu improvizace, Siemens</figcaption>
+          </figure>
+        </div>
+        <p class="clients">Kde jsem působil: workshopy pro Kofolu, ČSOB, Českou spořitelnu a Veolii.</p>
+      </div>
+    </section>
+
+    <section id="kontakt" class="contact-band" aria-labelledby="kontakt-title">
+      <div class="wrap">
+        <div class="cta">
+          <p class="eyebrow">Kontakt</p>
+          <h2 id="kontakt-title">Domluvme si krátkou úvodní schůzku</h2>
+          <p>Sejdeme se osobně, nebo si na 15–20 minut zavoláme online a ujasníme si, co váš tým potřebuje. Samotný workshop pak proběhne osobně u vás.</p>
+          <p class="avail">Volné pondělky pro workshopy: <span class="nowrap">březen–květen 2027</span></p>
+          <div class="ctas">
+            <a class="btn btn-coral js-mail" href="#kontakt" data-subject="Úvodní schůzka – firmy a týmy">&#116;omas&#64;panucitel&#46;cz</a>
+            <a class="btn btn-ghost" href="tel:+420724287466">Zavolat 724&nbsp;287&nbsp;466</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>© <span id="year">2026</span> Tomáš Kováč · i-school.cz · <a href="/">Úvod</a> · <a href="/firmy/">Firmy</a> · <a href="/klasane/">Klasané</a></p>
+    </div>
+  </footer>
+  <script>
+    document.getElementById("year").textContent = String(new Date().getFullYear());
+    (function () {
+      var address = ["tomas", "panucitel.cz"].join(String.fromCharCode(64));
+      document.querySelectorAll("a.js-mail").forEach(function (link) {
+        var subject = link.getAttribute("data-subject");
+        link.href = "mailto:" + address + (subject ? "?subject=" + encodeURIComponent(subject) : "");
+        link.textContent = address;
+      });
+    })();
+  </script>
+</body>
+</html>
