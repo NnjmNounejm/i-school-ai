@@ -215,7 +215,7 @@ footer .disc{margin-top:8px}
         <h3>Cena workshopu za každou skupinu</h3>
         <div class="price"><span>Improvizace pro sborovnu</span><b>14 900 Kč</b></div>
         <div class="price"><span>AI prakticky pro školu</span><b>14 900 Kč</b></div>
-        <div class="price"><span>Sborovna jinak: AI + improvizace</span><b>24 900 Kč</b></div>
+        <div class="price"><span>Sborovna jinak: AI&nbsp;+&nbsp;improvizace</span><b>24 900 Kč</b></div>
         <p class="small">Cena platí za každou skupinu (12–15 lidí). Druhá skupina znamená druhý běh workshopu.</p>
         <a class="btn btn-coral" href="https://sborovna.lovable.app/" target="_blank" rel="noopener">Co se na workshopu děje&nbsp;→</a>
       </div>
@@ -234,10 +234,10 @@ footer .disc{margin-top:8px}
         <div class="block pay">
           <div class="k">Škola zaplatí za workshop</div>
           <div class="pay-row"><span>Jedno téma</span><b id="payOne">14 900 Kč</b></div>
-          <div class="pay-row"><span>AI + improvizace</span><b id="payCombo">24 900 Kč</b></div>
-          <div class="f" id="payNote">14 900 Kč za jedno téma, 24 900 Kč za kombinaci AI + improvizace, vždy za každou skupinu.</div>
+          <div class="pay-row"><span>AI&nbsp;+&nbsp;improvizace</span><b id="payCombo">24 900 Kč</b></div>
+          <div class="f" id="payNote">14&nbsp;900&nbsp;Kč za jedno téma, 24&nbsp;900&nbsp;Kč za kombinaci AI&nbsp;+&nbsp;improvizace, vždy za každou skupinu.</div>
         </div>
-        <p class="rest"><span id="restLead">Zbytek dotace zůstává škole v projektu.</span><span id="restDetail">Po zaplacení jednoho tématu zbývá 25 996 Kč, po kombinaci AI + improvizace 15 996 Kč.</span></p>
+        <p class="rest"><span id="restLead">Zbytek dotace zůstává škole v projektu.</span><span id="restDetail">Po zaplacení jednoho tématu zbývá 25&nbsp;996&nbsp;Kč, po kombinaci AI&nbsp;+&nbsp;improvizace 15&nbsp;996&nbsp;Kč.</span></p>
       </div>
       <p class="small">Orientační výpočet dle jednotkové ceny šablony 2.II/4 (MŠ 2.I/5). Počet skupin počítá s nejvýše 15 lidmi ve skupině. Jak částku v projektu použijete, rozhoduje škola jako příjemce dotace.</p>
     </div>
@@ -360,9 +360,9 @@ function fmt(x){return x.toString().replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0')}
 function kc(x){return fmt(x)+'\u00a0Kč'}
 function groupsLabel(g){return g===1?'1 skupina, 1 běh workshopu':(g<5?g+' skupiny, '+g+' běhy workshopu':g+' skupin, '+g+' běhů workshopu')}
 function payNoteText(g){
-  if(g===1)return '14\u00a0900\u00a0Kč za jedno téma, 24\u00a0900\u00a0Kč za kombinaci AI + improvizace, vždy za každou skupinu.';
+  if(g===1)return '14\u00a0900\u00a0Kč za jedno téma, 24\u00a0900\u00a0Kč za kombinaci AI\u00a0+\u00a0improvizace, vždy za každou skupinu.';
   var za=g<5?g+' skupiny':g+' skupin';
-  return za+': '+g+' × 14\u00a0900\u00a0Kč za jedno téma, '+g+' × 24\u00a0900\u00a0Kč za kombinaci AI + improvizace.';
+  return za+': '+g+'\u00a0×\u00a014\u00a0900\u00a0Kč za jedno téma a '+g+'\u00a0×\u00a024\u00a0900\u00a0Kč za kombinaci AI\u00a0+\u00a0improvizace.';
 }
 function u(){
   var n=+r.value,g=Math.ceil(n/15),grant=n*3408,one=g*ONE,combo=g*COMBO,leftOne=grant-one,leftCombo=grant-combo;
@@ -376,11 +376,11 @@ function u(){
   if(leftOne>0&&leftCombo>0){
     restLead.textContent='Zbytek dotace zůstává škole v projektu.';
     restDetail.hidden=false;
-    restDetail.textContent='Po zaplacení jednoho tématu zbývá '+kc(leftOne)+', po kombinaci AI + improvizace '+kc(leftCombo)+'.';
+    restDetail.textContent='Po zaplacení jednoho tématu zbývá '+kc(leftOne)+', po kombinaci AI\u00a0+\u00a0improvizace '+kc(leftCombo)+'.';
   }else if(leftOne>0){
     restLead.textContent='Zbytek dotace zůstává škole v projektu.';
     restDetail.hidden=false;
-    restDetail.textContent='Po zaplacení jednoho tématu zbývá '+kc(leftOne)+'. Kombinace AI + improvizace je v tomto počtu pedagogů vyšší než dotace ze šablony.';
+    restDetail.textContent='Po zaplacení jednoho tématu zbývá '+kc(leftOne)+'. Kombinace AI\u00a0+\u00a0improvizace je v tomto počtu pedagogů vyšší než dotace ze šablony.';
   }else{
     restLead.textContent='Při tomto počtu pedagogů je cena workshopu vyšší než částka ze šablony.';
     restDetail.hidden=true;
