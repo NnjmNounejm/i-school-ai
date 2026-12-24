@@ -9,7 +9,11 @@
   "background": ["ZŠ Ostrava–Nová Bělá", "výuka s iPady 1:1", "Google Workspace ve výuce"],
   "specializations": ["AI ve vzdělávání", "AI pro firmy", "AI gramotnost", "soft skills", "komunikace", "divadelní improvizace", "facilitace"],
   "audiences": ["školy", "učitelé", "žáci", "firmy", "týmy", "veřejná správa", "instituce"],
-  "projects": [{"name":"Sborovna","url":"https://sborovna.lovable.app/"}],
+  "projects": [
+    {"name":"Sborovna","url":"https://sborovna.lovable.app/"},
+    {"name":"Workshopy pro firmy a týmy","url":"https://i-school.cz/firmy/"},
+    {"name":"Workshop pro ředitele (šablony OP JAK)","url":"https://i-school.cz/sborovna-sablony/"}
+  ],
   "contact": "mailto:tomas@panucitel.cz",
-  "lastUpdated": "2026-10-22"
+  "lastUpdated": "2026-12-24"
 }
